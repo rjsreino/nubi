@@ -28,18 +28,18 @@ tools/evals       The 30 test conversations and their runner
 
 ## Commands
 
-Task 1.1 creates these scripts. Until then they do not exist. Keep this list correct.
+Each script is added by the task that needs it; the task is shown until it exists. Keep this list correct.
 
 ```
-docker compose up -d     Start local PostgreSQL
-pnpm dev                 Server and web pages
-pnpm dev:mobile          Expo app
-pnpm db:generate         Create a migration from the schema
-pnpm db:migrate          Apply migrations
 pnpm check               Lint, types and tests, same as GitHub Actions
 pnpm test <file>         One test file
-pnpm simulate            Simulated room screens
-pnpm evals               The 30 conversations. Costs money, so ask first
+docker compose up -d     Start local PostgreSQL                (task 1.2)
+pnpm db:generate         Create a migration from the schema    (task 1.2)
+pnpm db:migrate          Apply migrations                      (task 1.2)
+pnpm dev                 Server and web pages                  (tasks 1.2, 1.8)
+pnpm dev:mobile          Expo app                              (task 1.10)
+pnpm evals               The 30 conversations. Costs money, so ask first (task 2.10)
+pnpm simulate            Simulated room screens                (task 1.6)
 ```
 
 ## Rules that must always hold
