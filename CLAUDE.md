@@ -65,6 +65,7 @@ pnpm evals               The 30 conversations. Costs money, so ask first
 - Change the schema only through migrations. Never edit one that has been deployed.
 - Nothing may query the database on a short timer, and `/health` must not touch it. Neon's free hours depend on it sleeping.
 - Tokens are random, stored only as hashes and never placed in URLs.
+- Commits follow Conventional Commits: `type: short summary` in lowercase, for example `feat: add pairing codes`. Types: `feat`, `fix`, `docs`, `test`, `refactor`, `chore`, `ci`. One logical change per commit. Pull request titles use the same format.
 - App text goes in language files from the start (English, then Korean).
 - Claude: model name from `AI_MODEL`, strict tools, at most 3 calls per turn. Handle timeouts, `refusal` and `max_tokens`. Read content by block type. Check current docs before using an API feature.
 
